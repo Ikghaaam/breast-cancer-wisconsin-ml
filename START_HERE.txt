@@ -1,0 +1,96 @@
+===============================================================================
+BRCA CANCER PREDICTION - MACHINE LEARNING PROJECT
+===============================================================================
+
+FICHIER PRINCIPAL (EXÉCUTER CECI)
+-------------------------------------------------------------------------------
+
+notebook_complet.ipynb
+
+- C'est le seul fichier à exécuter pour reproduire toutes les étapes.  
+- Contient : données, prétraitement, modèles, visualisations, rapport.  
+- 1269 lignes de code, 100+ cellules commentées.  
+
+Commande pour lancer :  
+    jupyter notebook notebook_complet.ipynb
+
+-------------------------------------------------------------------------------
+
+DÉMARRAGE RAPIDE (3 étapes)
+-------------------------------------------------------------------------------
+
+1. Installer les dépendances :  
+    pip install -r requirements.txt
+
+2. Lancer le notebook :  
+    jupyter notebook notebook_complet.ipynb
+
+3. Suivi des expériences MLflow (dans un autre terminal) :  
+    mlflow ui  
+    Accès : http://localhost:5000
+
+-------------------------------------------------------------------------------
+
+FICHIERS IMPORTANTS
+-------------------------------------------------------------------------------
+
+- notebook_complet.ipynb    ← fichier principal  
+- data/brca.csv             ← dataset (569 patients, 30 caractéristiques)  
+- requirements.txt          ← dépendances Python  
+- README.md                 ← guide de démarrage  
+- PROJECT_STRUCTURE.txt     ← documentation de la structure  
+- SUMMARY.txt               ← do 
+
+-------------------------------------------------------------------------------
+
+CONTENU DU NOTEBOOK
+-------------------------------------------------------------------------------
+
+Chaque section contient : titre clair, explications détaillées, code commenté, résultats affichés.
+
+1. Imports et configuration  
+2. Chargement et exploration des données  
+3. Prétraitement (normalisation, split Train/Test)  
+4. Initialisation MLflow  
+5. Modèles de classification (9 modèles) :
+   - Régression Logistique
+   - KNN (k=3, k=5)
+   - Decision Tree
+   - SVM (Linear et RBF)
+   - Random Forest
+   - AdaBoost
+   - Gradient Boosting
+   - Réseau de neurones PyTorch
+6. Réduction de dimension (PCA, t-SNE, NMF)  
+7. Clustering (K-Means, Agglomerative, DBSCAN)  
+8. Comparaison des modèles  
+9. Visualisations (8 graphiques)  
+10. Rapport final détaillé  
+11. Résumé MLflow 
+
+
+RÉSULTATS GÉNÉRÉS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+    Après exécution, vous obtenez:
+
+        8 Visualisations PNG:
+        01_model_comparison.png       - Comparaison Accuracy/F1/AUC
+        02_pca_visualization.png      - PCA 2D
+        03_tsne_visualization.png     - t-SNE 2D
+        04_clustering_comparison.png  - Clustering
+        05_confusion_matrices.png     - Matrices
+        06_roc_curves.png            - Courbes ROC
+        07_feature_importance.png    - Top 15 features
+        08_clustering_metrics.png    - Métriques clustering
+
+        1 Rapport textuel complet:
+        RAPPORT_FINAL.txt            - 1000+ lignes
+
+        Tous les résultats dans MLflow:
+        mlruns/                      - Dossier MLflow
+
+
+
+
+

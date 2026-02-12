@@ -1,0 +1,156 @@
+===============================================================================
+PROJET MACHINE LEARNING - BREAST CANCER PREDICTION
+===============================================================================
+
+FICHIERS PRINCIPAUX
+-------------------------------------------------------------------------------
+
+- notebook_complet.ipynb  
+  Fichier principal contenant :
+  • le chargement des données  
+  • le prétraitement  
+  • les modèles de classification  
+  • la réduction de dimension  
+  • le clustering  
+  • les visualisations  
+  • le rapport final  
+
+- data/brca.csv  
+  Dataset :
+  • 569 observations  
+  • 30 caractéristiques  
+  • Variable cible : Benign / Malignant  
+
+- requirements.txt  
+  Bibliothèques nécessaires :
+  pandas, numpy, scikit-learn, torch, matplotlib, seaborn, mlflow, jupyter  
+
+- README.md  
+  Instructions d’installation et d’exécution du projet  
+
+-------------------------------------------------------------------------------
+
+CONTENU DU NOTEBOOK
+-------------------------------------------------------------------------------
+
+1. Imports et configuration  
+   - Import des librairies  
+   - Fixation des random seeds  
+
+2. Chargement et exploration  
+   - Lecture du fichier CSV  
+   - Statistiques descriptives  
+   - Distribution des classes  
+
+3. Prétraitement  
+   - Séparation features / target  
+   - Normalisation (StandardScaler)  
+   - Split Train/Test (80/20)  
+
+4. MLflow  
+   - Initialisation  
+   - Tracking des expériences  
+
+5. Classification (9 modèles)  
+   - Régression Logistique  
+   - KNN (k=3, k=5)  
+   - Decision Tree  
+   - SVM (Linear et RBF)  
+   - Random Forest  
+   - AdaBoost  
+   - Gradient Boosting  
+   - Réseau de neurones PyTorch  
+
+6. Réseau de neurones (PyTorch)  
+   - Architecture  
+   - Entraînement  
+   - Évaluation  
+
+7. Réduction de dimension  
+   - PCA  
+   - t-SNE  
+   - NMF  
+
+8. Clustering  
+   - K-Means  
+   - Agglomerative Clustering  
+   - DBSCAN  
+
+9. Comparaison des modèles  
+   - Tableau récapitulatif des métriques  
+
+10. Visualisations  
+   - Comparaison des modèles  
+   - PCA 2D  
+   - t-SNE 2D  
+   - Matrices de confusion  
+   - Courbes ROC  
+   - Importance des variables  
+   - Métriques de clustering  
+
+11. Rapport final  
+   - Méthodologie  
+   - Résultats  
+   - Analyse  
+   - Conclusion  
+
+-------------------------------------------------------------------------------
+
+RÉSULTATS OBTENUS (indicatif)
+-------------------------------------------------------------------------------
+
+Classification :
+- Accuracy : 95% à 99%  
+- F1-Score : 0.93 à 0.98  
+- ROC-AUC : 0.98 à 0.99  
+
+Clustering :
+- Silhouette Score (K-Means) > 0.50  
+- Silhouette Score (Agglomerative) > 0.50  
+
+Réduction de dimension :
+- PCA (2 composantes) ≈ 90% de variance expliquée  
+
+-------------------------------------------------------------------------------
+
+UTILISATION
+-------------------------------------------------------------------------------
+
+1. Installation :
+   pip install -r requirements.txt
+
+2. Lancer le notebook :
+   jupyter notebook notebook_complet.ipynb
+
+3. Pour visualiser les expériences MLflow :
+   mlflow ui
+   puis ouvrir http://localhost:5000
+
+Le notebook génère automatiquement :
+- les visualisations  
+- les métriques  
+- le rapport final  
+
+-------------------------------------------------------------------------------
+
+Conseils pour l’évaluation du projet
+-------------------------------------------------------------------------------
+
+1. Pour comprendre rapidement le travail :
+   - Lire le fichier README.md  
+   - Ouvrir notebook_complet.ipynb  
+   - Exécuter les cellules dans l’ordre  
+
+2. Pour consulter les résultats :
+   - Observer les visualisations  
+   - Lire la section "Rapport final" à la fin du notebook  
+
+3. Pour reproduire les résultats :
+   - Les random seeds sont fixés (NumPy, PyTorch)  
+   - Les expériences sont reproductibles  
+
+4. Pour analyser les performances détaillées :
+   - Lancer la commande : mlflow ui  
+   - Consulter les métriques enregistrées pour chaque modèle  
+
+===============================================================================
